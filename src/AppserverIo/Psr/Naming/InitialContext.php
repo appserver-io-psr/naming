@@ -107,7 +107,7 @@ class InitialContext
      *
      * @param \AppserverIo\Properties\PropertiesInterface $properties The configuration properties
      */
-    public function __construct(PropertiesInterface $properties = null)
+    public function __construct(?PropertiesInterface $properties = null)
     {
 
         // initialize the default properties if no ones has been passed
@@ -423,7 +423,7 @@ class InitialContext
             // return the initialized proxy instance
             return $proxyInstance;
 
-        } catch (\Exception $e) {
+        } catch (\Throwable $e) {
             // log and re-throw the exception
             $this->getApplication()->getNamingDirectory()->search('php:global/log/System')->error($e->__toString());
             throw $e;

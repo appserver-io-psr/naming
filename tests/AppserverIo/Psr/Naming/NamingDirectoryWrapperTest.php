@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\Naming;
  * @link      https://github.com/appserver-io-psr/naming
  * @link      http://www.appserver.io
  */
-class NamingDirectoryWrapperTest extends \PHPUnit_Framework_TestCase
+class NamingDirectoryWrapperTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -41,7 +41,7 @@ class NamingDirectoryWrapperTest extends \PHPUnit_Framework_TestCase
     {
 
         // create a stub for the NamingDirectoryInterface
-        $stub = $this->getMock('\AppserverIo\Psr\Naming\NamingDirectoryInterface');
+        $stub = $this->getMockBuilder('\AppserverIo\Psr\Naming\NamingDirectoryInterface')->getMock();
 
         // Configure the stub
         $stub->expects($this->any())

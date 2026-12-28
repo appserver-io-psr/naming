@@ -4,16 +4,16 @@
     "homepage": "https://github.com/appserver-io-psr/naming",
     "license": "OSL-3.0",
     "require": {
-        "php": ">=5.4.0",
+        "php": ">=8.2",
         "nikic/phlexy": "0.1",
-        "appserver-io/rmi": "~3.0",
-        "appserver-io/properties": "~2.0",
-        "appserver-io-psr/context": "~1.0",
-        "appserver-io-psr/servlet": "~4.0",
-        "appserver-io-psr/application": "~1.0"
+        "appserver-io/rmi": "^4.0",
+        "appserver-io/properties": "^4.0",
+        "appserver-io-psr/context": "^2.0",
+        "appserver-io-psr/servlet": "^5.0",
+        "appserver-io-psr/application": "^2.0"
     },
     "require-dev": {
-        "appserver-io/build": "~1.0"
+        "phpunit/phpunit": "^10.5"
     },
     "autoload": {
         "psr-0": {
