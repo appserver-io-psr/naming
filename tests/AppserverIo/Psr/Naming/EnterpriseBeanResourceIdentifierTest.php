@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\Naming;
  * @link      https://github.com/appserver-io-psr/naming
  * @link      http://www.appserver.io
  */
-class EnterpriseBeanResourceIdentifierTest extends \PHPUnit_Framework_TestCase
+class EnterpriseBeanResourceIdentifierTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -44,7 +44,7 @@ class EnterpriseBeanResourceIdentifierTest extends \PHPUnit_Framework_TestCase
      *
      * @return void
      */
-    public function setUp()
+    public function setUp(): void
     {
         $this->resourceIdentifier = new EnterpriseBeanResourceIdentifier();
     }

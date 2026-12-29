@@ -31,7 +31,7 @@ use AppserverIo\Properties\Properties;
  * @link      https://github.com/appserver-io-psr/naming
  * @link      http://www.appserver.io
  */
-class InitialContextTest extends \PHPUnit_Framework_TestCase
+class InitialContextTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -151,7 +151,7 @@ class InitialContextTest extends \PHPUnit_Framework_TestCase
      *
      * @return void
      */
-    public function setUp()
+    public function setUp(): void
     {
         $this->initialContext = new InitialContext();
     }
